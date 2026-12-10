@@ -17,7 +17,7 @@ for packet in packets:
 
     if packet.haslayer(TCP):
         sport = packet[TCP].sport # Sender port
-        dport = packet[TCP].sport # Receiver port
+        dport = packet[TCP].dport # Receiver port
     elif packet.haslayer(UDP):
         sport = packet[UDP].sport # Sender port
         dport = packet[UDP].dport # Receiver port
