@@ -29,4 +29,4 @@ post_df = post_df.drop('account', axis=1)
 
 
 if __name__ == '__main__':
-    print(t_df.head())
+    print(t_df.info())
